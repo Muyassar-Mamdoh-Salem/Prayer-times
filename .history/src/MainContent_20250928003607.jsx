@@ -1,0 +1,32 @@
+import React from 'react'
+import Grid from '@mui/material/Grid'
+import Stack from '@mui/material/Stack';
+
+const MainContent = () => {
+  return (
+    <div style={{  padding: "20px" }}>
+      <Grid container spacing={2} justifyContent="space-between" alignItems="center">
+        
+        <Grid item xs={6}>
+          <div >
+            <h2>4:20 | 2023</h2>
+            <p>مكة المكرمة</p>
+          </div>
+        </Grid>
+
+        <Grid item xs={6}>
+          <div >
+            <h2>متبقى حتى صلاة العصر</h2>
+            <p>00:10:20</p>
+          </div>
+        </Grid>
+
+      </Grid>
+       <div style={{ width:"100%", height:"1px",backgroundColor:"white"}}> </div>
+       
+    </div>
+
+  )
+}
+
+export default MainContent

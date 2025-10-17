@@ -1,0 +1,53 @@
+import React from 'react'
+import Grid from '@mui/material/Grid'
+import Stack from '@mui/material/Stack';
+import Paper from '@mui/material/Paper';
+import { styled } from '@mui/material/styles';
+import Prayer from './Prayer';
+
+const MainContent = () => {
+  
+const Item = styled(Paper)(({ theme }) => ({
+  backgroundColor: '#fff',
+  ...theme.typography.body2,
+  padding: theme.spacing(1),
+  textAlign: 'center',
+  color: (theme.vars ?? theme).palette.text.secondary,
+  ...theme.applyStyles('dark', {
+    backgroundColor: '#1A2027',
+  }),
+}));
+  return (
+    <div style={{  padding: "20px" }}>
+      <Grid container spacing={2} justifyContent="space-between" alignItems="center">
+        
+        <Grid item xs={6}>
+          <div >
+            <h2>4:20 | 2023</h2>
+            <p>مكة المكرمة</p>
+          </div>
+        </Grid>
+
+        <Grid item xs={6}>
+          <div >
+            <h2>متبقى حتى صلاة العصر</h2>
+            <p>00:10:20</p>
+          </div>
+        </Grid>
+
+      </Grid>
+       <div style={{ width:"100%", height:"1px",backgroundColor:"white"}}> </div>
+           <div>
+      <Stack direction="row" spacing={2}>
+        <Item>Item 1</Item>
+        <Item>Item 2</Item>
+        <Item>Item 3</Item>
+      </Stack>
+    </div>
+
+    </div>
+
+  )
+}
+
+export default MainContent
